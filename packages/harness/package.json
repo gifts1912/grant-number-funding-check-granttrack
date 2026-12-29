@@ -1,0 +1,92 @@
+{
+  "name": "dsh-grant-number-funding-check-granttrack",
+  "version": "0.1.1",
+  "description": "Grant Number & Funding Check: Find grant numbers in PDF acknowledgments. Check funding agencies and author lists, review project links and export evidence for grant reporting locally.",
+  "homepage": "https://zhiyuanv.com/granttrack.html",
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/grant-number-funding-check-granttrack.git"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "Grant Number",
+    "基金号核对",
+    "grant",
+    "number",
+    "granttrack",
+    "基金标注",
+    "科研成果",
+    "成果核验",
+    "项目结题",
+    "基金号",
+    "论文致谢",
+    "论文署名",
+    "基金结题",
+    "结题材料",
+    "funding check",
+    "funding statement",
+    "grant number",
+    "research output",
+    "funding acknowledgment",
+    "grant reporting",
+    "author verification",
+    "publication list",
+    "funding attribution",
+    "funding",
+    "funding-acknowledgment",
+    "grant-reporting",
+    "publications",
+    "author-verification",
+    "research-output",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp",
+    "mcp-server",
+    "vscode",
+    "claude-code",
+    "cursor",
+    "codex",
+    "local-first"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "LICENSE.md",
+    "icon.png",
+    "host.js",
+    "client.js",
+    "bin",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
