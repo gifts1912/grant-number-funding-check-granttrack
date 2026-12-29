@@ -6,6 +6,16 @@ Grant Number & Funding Check: Find grant numbers in PDF acknowledgments. Check f
 
 ![Grant Number & Funding Check · GrantTrack — local example with English captions](https://www.zhiyuanv.com/gifs/demo-granttrack-en.gif)
 
+## Try it in DeepSeek Harness
+
+Inspect the single Graph models record and review which project each footnote refers to.
+
+[See the walkthrough](https://www.zhiyuanv.com/en/deepseek-harness-granttrack-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=granttrack) · [Grant closeout](https://www.zhiyuanv.com/en/deepseek-harness-dossier-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=granttrack) · [Practice files](https://www.zhiyuanv.com/assets/harness/granttrack-example.zip)
+
+示例生成 1 条 Graph models 记录。检查脚注和批准号对应的是哪个项目。
+
+[操作教程](https://www.zhiyuanv.com/deepseek-harness-granttrack-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=granttrack) · [结题与成果归档](https://www.zhiyuanv.com/deepseek-harness-dossier-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=granttrack) · [练习包](https://www.zhiyuanv.com/assets/harness/granttrack-example.zip)
+
 ## Install
 
 For DeepSeek Harness Web, run this in a terminal, then restart the host.
