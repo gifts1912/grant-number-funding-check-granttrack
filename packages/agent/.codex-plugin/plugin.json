@@ -1,6 +1,6 @@
 {
   "name": "granttrack",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Grant Number & Funding Check: Find grant numbers in PDF acknowledgments. Check funding agencies and author lists, review project links and export evidence for grant reporting locally.",
   "author": {
     "name": "Zhiyuan Vision",

@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/granttrack",
   "title": "Grant Number & Funding Check · GrantTrack",
   "description": "Grant Number & Funding Check — Match publication versions",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "websiteUrl": "https://zhiyuanv.com/granttrack.html",
   "repository": {
     "url": "https://github.com/gifts1912/grant-number-funding-check-granttrack",
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "grant-number-funding-check-granttrack-mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       },
