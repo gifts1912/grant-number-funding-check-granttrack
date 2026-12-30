@@ -180,3 +180,10 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 
 </details>
 <!-- related-plugins:end -->
+
+
+## Pro annual pass · Pro 年会员
+
+免费预览。显示成果总数、未匹配和存疑数。完整展开 1 篇论文的署名、资助机构与批准号证据。Pro 可查看其余成果的逐篇证据、完整项目关联表或导出结题材料。 **¥29.9/年**，仅本插件有效，到期不自动续费。在插件面板开通或恢复，受限宿主只提供恢复入口。
+
+Verify one paper free. Pro includes full evidence and report exports. **CNY 29.9/year** for GrantTrack only. No automatic renewal. Open the plugin panel to purchase or restore access. Some hosts support restoration only.
